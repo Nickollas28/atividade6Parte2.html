@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Desconto de Centavos</title>
+</head>
+<body>
+<script>
+  let entrada = prompt("Digite o valor do produto (ex: 13.83):");
+  if (entrada !== null) {
+    let valor = parseFloat(entrada.replace(',', '.'));
+    if (!isNaN(valor)) {
+      let pagar = Math.floor(valor);
+      alert("Você pode pagar: R$ " + pagar);
+    } else {
+      alert("Valor inválido");
+    }
+  }
+</script>
+</body>
+</html>
